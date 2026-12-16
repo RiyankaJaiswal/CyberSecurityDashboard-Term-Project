@@ -28,7 +28,7 @@ bash run_all.sh         # runs every script and the tests
 VCDB is a convenience sample of publicly reported incidents. Only 224 incidents have a USD loss. KEV starts in 2021, so it overlaps VCDB for a few years only.
 
 ## Data sources
-- Project dataset: `datest_cyber.csv` [add original source and licence].
+- Project dataset: `datest_cyber.csv` ,https://www.kaggle.com/datasets/atharvasoundankar/global-cybersecurity-threats-2015-2024.
 - VERIS Community Database: https://github.com/vz-risk/VCDB
 - CISA KEV: https://github.com/cisagov/kev-data
 
