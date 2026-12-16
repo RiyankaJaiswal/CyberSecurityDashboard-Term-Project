@@ -1,6 +1,6 @@
 # Cyber Security Dashboard: analysis and real-data extension
 
-Term project, B.Sc. (Honours) Data Science and AI, IIT Guwahati. Author: Riyanka Jaiswal [roll number].
+Term project, B.Sc. (Honours) Data Science and AI, IIT Guwahati. Author: Riyanka Jaiswal [23035010281].
 
 ## What this project contains
 1. **Dashboard** on `data/datest_cyber.csv` (3,000 incidents, 2015-2024, 10 countries). Build guide in `powerbi/dax_measures.md`.
@@ -33,4 +33,4 @@ VCDB is a convenience sample of publicly reported incidents. Only 224 incidents 
 - CISA KEV: https://github.com/cisagov/kev-data
 
 ## AI assistance
-Code and drafts were produced with help from Claude (Anthropic). [Author to confirm: I ran all scripts, checked the outputs against the data, and understand the work.]
+Code and drafts were produced with help from Claude , ChatGPT, Gemini, Copilot. [Author to confirm: I ran all scripts, checked the outputs against the data, and understand the work.]
